@@ -1,0 +1,46 @@
+{
+  "displayName": "Radial Menu",
+  "name": "com.simontzky.radial-menu",
+  "unity": "2019.4",
+  "unityRelease": "0a12",
+  "description": "A highly customizable Unity Editor extension that provides quick access to commonly used windows through an elegant radial menu interface. Features include customizable hotkeys, visual feedback, hold-to-open or toggle modes, and support for any Unity Editor window.",
+  "category": "Engineering",
+  "keywords": [
+    "Unity",
+    "Editor",
+    "Quick Access",
+    "Menu",
+    "Radial",
+    "Hotkey",
+    "Window Manager",
+    "Productivity",
+    "Tool",
+    "UI"
+  ],
+  "version": "0.0.1",
+  "author": {
+    "name": "Simontzky",
+    "email": "kautzky.simon@outlook.com",
+    "url": "https://github.com/simontzky"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/simontzky/unity-radial-menu.git"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/simontzky/unity-radial-menu#readme",
+  "bugs": {
+    "url": "https://github.com/simontzky/unity-radial-menu/issues"
+  },
+  "dependencies": {
+    "com.unity.ugui": "1.0.0",
+    "com.unity.modules.unitywebrequest": "1.0.0"
+  },
+  "samples": [
+    {
+      "displayName": "Default Configuration",
+      "description": "A pre-configured setup with commonly used Unity Editor windows",
+      "path": "Samples~/Default Configuration"
+    }
+  ]
+}
